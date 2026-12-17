@@ -35,8 +35,11 @@
 
 <img width="1024" height="850" alt="image" src="https://github.com/user-attachments/assets/6a848539-4ea5-4d4c-b729-e16fb2abab0b" />
 
+<div align="center">
 
+<img width="416" height="275" alt="image" src="https://github.com/user-attachments/assets/dac7ee33-e75f-4a18-82ef-40a1d35f7d88" />
 
+</div>
 
 
 ---
